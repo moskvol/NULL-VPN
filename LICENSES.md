@@ -10,7 +10,7 @@ This is a preliminary source inventory, not a complete license-compliance attest
 | AndroidX Room / DataStore / WorkManager / Activity / Lifecycle / Core | see app/build.gradle.kts | Apache-2.0; https://github.com/androidx/androidx |
 | Kotlin Coroutines | 1.9.0 | Apache-2.0; https://github.com/Kotlin/kotlinx.coroutines |
 | ZXing Android Embedded | 4.3.0 | Apache-2.0; https://github.com/journeyapps/zxing-android-embedded |
-| AndroidLibXrayLite | v26.11.26 | Verify upstream license and obligations in https://github.com/2dust/AndroidLibXrayLite/tree/v26.11.26; not bundled |
+| AndroidLibXrayLite | v26.11.26 | LGPL-3.0; see [third-party notices](THIRD-PARTY-NOTICES.md); its AAR is not committed |
 | Xray-core | transitive in AAR | MPL-2.0; https://github.com/XTLS/Xray-core; verify exact bundled version and source distribution obligations |
 | JUnit | 4.13.2 | EPL-1.0; https://github.com/junit-team/junit4 |
 | JSON-java | 20240303 | Test only; verify license from https://github.com/stleary/JSON-java |
