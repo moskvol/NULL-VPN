@@ -1,0 +1,1 @@
+Optional: place a legally licensed Ndot font file here as ndot.ttf before building. The file is not supplied. In its absence the app uses an original canvas dot renderer with Latin and Cyrillic. Body text uses the Android system font.
